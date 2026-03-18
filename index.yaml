@@ -1,0 +1,32 @@
+apiVersion: v1
+entries:
+  openclaw-stack:
+  - apiVersion: v2
+    appVersion: 0.42.1
+    created: "2026-03-18T15:41:31.783108-07:00"
+    dependencies:
+    - alias: rad
+      condition: rad.enabled
+      name: rad-plugins
+      repository: https://charts.rad.security/stable
+      version: '>=2.0.0'
+    description: Hardened OpenClaw with optional RAD Security runtime protection
+    digest: 11ac15be3d2b8c7326c53a77e6fe48981bdd0b8a4b771c43e9a46dd6dc2e066f
+    home: https://clawkeeper.dev
+    keywords:
+    - openclaw
+    - security
+    - kubernetes
+    - rad-security
+    - ebpf
+    maintainers:
+    - name: Clawkeeper
+      url: https://clawkeeper.dev
+    name: openclaw-stack
+    sources:
+    - https://github.com/rad-security/clawkeeper
+    type: application
+    urls:
+    - https://charts.clawkeeper.dev/openclaw-stack-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-18T15:41:31.779532-07:00"
